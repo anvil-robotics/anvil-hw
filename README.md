@@ -46,7 +46,8 @@ STEP files of the gripper and its finger sets are in [`anvil-gripper/cad/`](anvi
 ## Get the hardware
 
 Every robot here is one you can order, assembled and tested, from [Anvil](https://anvil.bot): OpenARM and OpenYAM on
-their own or as complete teleop kits, the Anvil gripper, the 60 FPS camera module, and the Devbox that runs it all. Questions, or building something bigger? Head to [anvil.bot](https://anvil.bot).
+their own or as complete teleop kits, the Anvil gripper, the 60 FPS camera module, and the Devbox that runs it all.
+Questions, or building something bigger? Head to [anvil.bot](https://anvil.bot).
 
 ## License
 
