@@ -2,6 +2,10 @@
 
 URDF and MuJoCo models of Anvil's robots, the Anvil gripper with its CAD, and camera intrinsics and extrinsics.
 
+These are the robots [Anvil](https://anvil.bot) builds and ships: ready-to-go devkits for Physical AI, with the arms,
+grippers, cameras, compute and software to start collecting data the day they arrive. Simulate them here, then
+[get the real thing at shop.anvil.bot](https://shop.anvil.bot).
+
 | [OpenArm v1](openarm-v1) | [OpenArm v2](openarm-v2) | [OpenYAM](openyam) | [OpenYAM bimanual](openyam) | [Anvil gripper](anvil-gripper) |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="openarm-v1/openarm-v1.png" width="170"> | <img src="openarm-v2/openarm-v2.png" width="170"> | <img src="openyam/openyam.png" width="170"> | <img src="openyam/openyam-bimanual.png" width="170"> | <img src="anvil-gripper/gripper.png" width="170"> |
@@ -38,6 +42,22 @@ the `*_cam` links of its URDF.
 ## Gripper CAD
 
 STEP files of the gripper and its finger sets are in [`anvil-gripper/cad/`](anvil-gripper/cad).
+
+## Get the hardware
+
+Every robot here is one you can order, assembled and tested, from [shop.anvil.bot](https://shop.anvil.bot):
+
+- [OpenARM 2.0](https://shop.anvil.bot/products/openarm-v2-0), on its own, as a
+  [Quest teleop kit](https://shop.anvil.bot/products/openarm-quest-teleop-kit), a
+  [leader-follower kit](https://shop.anvil.bot/products/open-arm-leader-follower-kit), or
+  [with dexterous hands](https://shop.anvil.bot/products/openarm-2-0-with-dextrous-hands)
+- [OpenYAM](https://shop.anvil.bot/products/openyam), on its own or as a
+  [Quest teleop kit](https://shop.anvil.bot/products/openyam-quest-teleop-kit) with one arm or two
+- The [Anvil gripper](https://shop.anvil.bot/products/customizable-gripper) and the
+  [60 FPS camera module](https://shop.anvil.bot/products/60-fps-camera-module)
+- The [Anvil Devbox](https://shop.anvil.bot/products/anvil-devbox-2-0) that runs it all
+
+Questions, or building something bigger? Head to [anvil.bot](https://anvil.bot).
 
 ## License
 
