@@ -4,7 +4,7 @@ URDF and MuJoCo models of Anvil's robots, the Anvil gripper with its CAD, and ca
 
 These are the robots [Anvil](https://anvil.bot) builds and ships: ready-to-go devkits for Physical AI, with the arms,
 grippers, cameras, compute and software to start collecting data the day they arrive. Simulate them here, then
-[get the real thing at shop.anvil.bot](https://shop.anvil.bot).
+[get the real thing at anvil.bot](https://anvil.bot).
 
 | [OpenArm v1](openarm-v1) | [OpenArm v2](openarm-v2) | [OpenYAM](openyam) | [OpenYAM bimanual](openyam) | [Anvil gripper](anvil-gripper) |
 |:---:|:---:|:---:|:---:|:---:|
@@ -45,19 +45,9 @@ STEP files of the gripper and its finger sets are in [`anvil-gripper/cad/`](anvi
 
 ## Get the hardware
 
-Every robot here is one you can order, assembled and tested, from [shop.anvil.bot](https://shop.anvil.bot):
-
-- [OpenARM 2.0](https://shop.anvil.bot/products/openarm-v2-0), on its own, as a
-  [Quest teleop kit](https://shop.anvil.bot/products/openarm-quest-teleop-kit), a
-  [leader-follower kit](https://shop.anvil.bot/products/open-arm-leader-follower-kit), or
-  [with dexterous hands](https://shop.anvil.bot/products/openarm-2-0-with-dextrous-hands)
-- [OpenYAM](https://shop.anvil.bot/products/openyam), on its own or as a
-  [Quest teleop kit](https://shop.anvil.bot/products/openyam-quest-teleop-kit) with one arm or two
-- The [Anvil gripper](https://shop.anvil.bot/products/customizable-gripper) and the
-  [60 FPS camera module](https://shop.anvil.bot/products/60-fps-camera-module)
-- The [Anvil Devbox](https://shop.anvil.bot/products/anvil-devbox-2-0) that runs it all
-
-Questions, or building something bigger? Head to [anvil.bot](https://anvil.bot).
+Every robot here is one you can order, assembled and tested, from [Anvil](https://anvil.bot): OpenARM and OpenYAM on
+their own or as Quest teleop and leader-follower kits, the Anvil gripper, the 60 FPS camera module, and the Devbox that
+runs it all. Questions, or building something bigger? Head to [anvil.bot](https://anvil.bot).
 
 ## License
 
