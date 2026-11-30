@@ -2,6 +2,10 @@
 
 URDF and MuJoCo models of Anvil's robots, the Anvil gripper with its CAD, and camera intrinsics and extrinsics.
 
+These are the robots [Anvil](https://anvil.bot) builds and ships: ready-to-go devkits for Physical AI, with the arms,
+grippers, cameras, compute and software to start collecting data the day they arrive. Simulate them here, then
+[get the real thing at anvil.bot](https://anvil.bot).
+
 | [OpenArm v1](openarm-v1) | [OpenArm v2](openarm-v2) | [OpenYAM](openyam) | [OpenYAM bimanual](openyam) | [Anvil gripper](anvil-gripper) |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="openarm-v1/openarm-v1.png" width="170"> | <img src="openarm-v2/openarm-v2.png" width="170"> | <img src="openyam/openyam.png" width="170"> | <img src="openyam/openyam-bimanual.png" width="170"> | <img src="anvil-gripper/gripper.png" width="170"> |
@@ -38,6 +42,12 @@ the `*_cam` links of its URDF.
 ## Gripper CAD
 
 STEP files of the gripper and its finger sets are in [`anvil-gripper/cad/`](anvil-gripper/cad).
+
+## Get the hardware
+
+Every robot here is one you can order, assembled and tested, from [Anvil](https://anvil.bot): OpenARM and OpenYAM on
+their own or as complete teleop kits, the Anvil gripper, the 60 FPS camera module, and the Devbox that runs it all.
+Questions, or building something bigger? Head to [anvil.bot](https://anvil.bot).
 
 ## License
 
